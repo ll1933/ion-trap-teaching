@@ -1,5 +1,7 @@
 ﻿# Ion-trap teaching module
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24597344.svg)](https://doi.org/10.5281/zenodo.24597344)
+
 Simulation code for the article
 
 Contact: Lin Li, lilin@hhtc.edu.cn, School of Electronic and Information
@@ -129,11 +131,11 @@ If you use this software, please cite the article and the archived release:
 ```
 Li, L. (2026). srteaching8: A reproducible molecular-dynamics module for
 teaching Coulomb-crystal physics (v1.0.0). Zenodo.
-https://doi.org/10.5281/zenodo.XXXXXXX
+https://doi.org/10.5281/zenodo.24597344
 ```
 
-The DOI and repository URL are placeholders in the review version and will be
-activated before publication.
+The archived version is available at https://doi.org/10.5281/zenodo.24597344.
+The development repository is https://github.com/ll1933/ion-trap-teaching.
 
 ## License
 
