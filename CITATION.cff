@@ -1,0 +1,22 @@
+﻿cff-version: 1.2.0
+message: "If you use this software in teaching or research, please cite the archived version and the accompanying article."
+title: "srteaching8: A reproducible molecular-dynamics module for teaching Coulomb-crystal physics"
+abstract: "Python simulation of laser-cooled Sr+ ions in a linear Paul trap, with explicit radio-frequency fields, Coulomb interactions, Doppler cooling, and a secular/micromotion temperature decomposition."
+authors:
+  - family-names: "Li"
+    given-names: "Lin"
+    email: "lilin@hhtc.edu.cn"
+    affiliation: "School of Electronic and Information Engineering, Huaihua University, Huaihua 418000, China"
+version: "1.0.0"
+date-released: "2026-11-23"
+license: "MIT"
+doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/XXXX/ion-trap-teaching"
+keywords:
+  - "ion trap"
+  - "Paul trap"
+  - "Coulomb crystal"
+  - "Doppler cooling"
+  - "physics education"
+  - "molecular dynamics"
+

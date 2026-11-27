@@ -1,0 +1,24 @@
+{
+  "title": "srteaching8: A reproducible molecular-dynamics module for teaching Coulomb-crystal physics",
+  "description": "Python simulation of laser-cooled Sr+ ions in a linear Paul trap for undergraduate teaching. The module integrates the full equations of motion with a velocity-Verlet scheme, explicit radio-frequency and static fields, pairwise Coulomb repulsion, one-dimensional Doppler cooling, and photon recoil. It produces Coulomb-crystal images, Mathieu stability diagrams, cooling curves, secular/micromotion temperature decompositions, and a structure-classification workflow. The archive includes the simulation, figure-generation scripts, convergence data, archived figures, a smoke test, and documentation.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Li, Lin",
+      "affiliation": "School of Electronic and Information Engineering, Huaihua University, Huaihua 418000, China"
+    }
+  ],
+  "keywords": [
+    "ion trap",
+    "Paul trap",
+    "Coulomb crystal",
+    "physics education",
+    "molecular dynamics",
+    "Doppler cooling"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-11-27",
+  "language": "eng"
+}
