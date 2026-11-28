@@ -82,12 +82,12 @@ invert Eq. (9) of the article:
 
 The classifier uses fixed radial thresholds (2 micrometres and 8 micrometres)
 calibrated for N = 50 Sr+ ions in the reference trap. The axial inter-ion
-spacing varies from about 9 micrometres at 2 V to about 50 micrometres at
-10 V, so the thresholds correspond to r_max/d between 0.04 and 0.23, and
+spacing a varies from about 9 micrometres at 2 V to about 50 micrometres at
+10 V, so the thresholds correspond to r_max/a between 0.04 and 0.23, and
 between 0.16 and 0.9. That factor-of-five variation is why the thresholds
 must be rescaled for other parameters. For other N, masses, or geometries the
 thresholds must be rescaled. The class `LaserCoolingSimulator` exposes
-`detect_structure_type`; `tools/verify_convergence.py` reports r_max/d so the
+`detect_structure_type`; `tools/verify_convergence.py` reports r_max/a so the
 calibration can be checked.
 
 ## Verification and reproducibility
